@@ -28,3 +28,11 @@ Task 4- LO1&LO4: Documentation
 Write a report outlining the steps you took, the functionality of the website's design, any
 obstacles you encountered, how you overcame them, and the lessons you learned from the
 project. Make sure all sources are correctly cited using the APA 7th Edition referencing format.
+
+Task 5 – LO4: Presentation
+Create a presentation outlining your project that lasts 10 minutes. The purpose of the
+functionality, your process, the responsibilities of each team member, and a demonstration of the
+functionality should all be included in the presentation.
+Reminder: The project's due date is one month from the day it was assigned. Project materials
+must be submitted through the university's submission portal, including all code, GitHub
+repositories, reports, and presentations.
