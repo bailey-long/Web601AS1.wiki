@@ -10,3 +10,4 @@ Comments are to be written above the line of code they reference, a space after 
 
 # File / Folder naming
 `File/Folder naming to be lowercase with underscore between words`
+test_folder.js
