@@ -1,3 +1,7 @@
 # Comments
 
-# etc
+# Functions
+
+# Variables
+
+# File / Folder naming
