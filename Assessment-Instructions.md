@@ -1,4 +1,4 @@
-# Welcome to the Web601AS1 wiki!
+Welcome to the Web601AS1 wiki!
 
 The objective of this group project is to programme a specific web functionality on a server using
 Node.js, a well-known JavaScript runtime built on Chrome's V8 JavaScript engine.
