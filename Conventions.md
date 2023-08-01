@@ -5,7 +5,7 @@ Comments are to be written above the line of code they reference, a space after 
 `Def SomeFunction()`
 
 # Functions/ Variables
-Camelcase naming, eg. someFunction() / someVariable
+Camelcase naming, eg. someFunction() / someVariable  
 Name with care
 
 # Operators
