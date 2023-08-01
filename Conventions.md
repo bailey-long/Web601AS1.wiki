@@ -1,4 +1,6 @@
 # Comments
+Comments are to be written above the line of code they reference, a space after the declaration is expected and the first word is capatalized
+
 `// This is a comment `  
 `Def SomeFunction()`
 
