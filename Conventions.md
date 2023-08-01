@@ -1,6 +1,6 @@
 # Comments
-`// This is a comment \n
-Def SomeFunction()`
+`// This is a comment `  
+`Def SomeFunction()`
 
 # Functions
 
